@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+.eggs/
+*.egg
+*.log
+*.sqlite3
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Docker
+*.tar
+*.log
+.docker/
+docker-compose.override.yml
+# Ignore Docker build cache
+**/.dockerignore
+
+# Kubernetes
+*.kubeconfig
+*.yaml~
+*.bak
+
+# IDEs & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Testing & Coverage
+.coverage
+htmlcov/
+.cache/
+pytest_cache/
+
+# Grafana & Prometheus
+# (ignore local data directories if you mount them)
+grafana-data/
+prometheus-data/
